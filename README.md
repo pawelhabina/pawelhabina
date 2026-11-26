@@ -101,4 +101,4 @@ W wolnym czasie rozwijam własny **homelab oparty o Proxmox VE**, gdzie:
 
 * GitHub: https://github.com/pawelhabina
 * Discord: pravel9
-* E-mail: [pawel.habina26@gmail.com](mailto:pawel.habina26@gmail.com)
+* E-mail: [p.habina@seabyte.pl](mailto:p.habina@seabyte.pl)
